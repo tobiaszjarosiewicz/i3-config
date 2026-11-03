@@ -47,7 +47,6 @@ signal=10
 # The type defaults to "mem" if the instance is not specified.
 [memory]
 label=MEM 
-separator=false
 interval=30
 
 #[memory]
@@ -80,7 +79,6 @@ interval=30
 #IFACE=wlan0
 color=#00FF00
 interval=10
-separator=false
 
 [wifi]
 #INTERFACE=wlp3s0
@@ -168,6 +166,9 @@ interval=10
 #idle_color=white
 #total_color=white
 
+[poezio_unread]
+interval=once
+signal=10
 
 # Key indicators
 #

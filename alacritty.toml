@@ -1,0 +1,37 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/Mariana.toml"
+]
+
+[font]
+size = 12.0
+
+[font.normal]
+family = "monospace"
+style = "Regular"
+
+[font.bold]
+family = "monospace"
+style = "Bold"
+
+[font.italic]
+family = "monospace"
+style = "Italic"
+
+#[[font.normal]]
+#family = "Noto Color Emoji"
+
+# History
+[scrolling]
+history = 12000
+multiplier = 3
+
+
+# ==============================================================================
+# Window Settings
+# Padding matches modern aesthetic (urxvt had no internal padding)
+# ==============================================================================
+[window]
+decorations = "None"
+padding = { x = 6, y = 6 }
+dynamic_padding = true
